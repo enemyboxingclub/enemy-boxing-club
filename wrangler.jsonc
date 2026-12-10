@@ -1,0 +1,16 @@
+{
+  "name": "enemy-boxing-club",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "enemy-boxing-club-db",
+      "database_id": "094ee0f3-970d-4c69-b649-9cde70a03af3"
+    }
+  ]
+}
