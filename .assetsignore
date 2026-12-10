@@ -1,0 +1,14 @@
+worker.js
+wrangler.jsonc
+wrangler.toml
+.assetsignore
+.git/
+.github/
+.wrangler/
+node_modules/
+.env*
+.dev.vars*
+*.sql
+SCHEDULE-README.txt
+package.json
+package-lock.json
